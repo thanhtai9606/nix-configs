@@ -16,6 +16,7 @@
       ./neovim.nix
       ./flutter.nix
       ./dotnet.nix
+      ./python.nix
     ]
     ++ lib.optionals (hostProfile == "laptop") [
       ./display-kanshi.nix

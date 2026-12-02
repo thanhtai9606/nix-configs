@@ -46,6 +46,7 @@ in {
     yazi
     postman
     kubernetes-helm
+    ugrep
 
     # VPN (fish alias vpn-becamex uses openconnect)
     openconnect

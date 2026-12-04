@@ -11,6 +11,7 @@
     ./locale.nix
     ./packages.nix
     ./dev.nix
+    ./waydroid.nix
     ./users.nix
     ./home-manager.nix
   ];

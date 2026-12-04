@@ -17,6 +17,7 @@
       ./flutter.nix
       ./dotnet.nix
       ./python.nix
+      ./waydroid.nix
     ]
     ++ lib.optionals (hostProfile == "laptop") [
       ./display-kanshi.nix

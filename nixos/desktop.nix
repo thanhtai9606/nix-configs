@@ -26,4 +26,11 @@
   programs.nix-ld.enable = true;
   programs.firefox.enable = true;
   programs.niri.enable = true;
+
+  # AppImages mount FUSE and run ELF outside NixOS FHS (e.g. libxkbcommon.so.0).
+  programs.appimage = {
+    enable = true;
+    # ./Foo.AppImage goes through appimage-run (FHS) instead of bare FUSE + missing .so
+    binfmt = true;
+  };
 }
